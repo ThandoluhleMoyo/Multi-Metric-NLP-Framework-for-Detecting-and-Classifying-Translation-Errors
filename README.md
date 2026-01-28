@@ -36,30 +36,25 @@ This project implements a multi-stage validation and classification pipeline to 
 The result is a repeatable, explainable, and scalable framework suitable for low-resource language evaluation.
 
 ## Architecture & Data Flow
+
 Corrected FLORES isiZulu Dataset
-↓
-Data Loading & Preparation (Sentence Pair Alignment + Ground Truth Labeling)
-↓
+        ↓
 Metric Computation
-
-BLEU
-
-CHrF
-
-mBERT Semantic Similarity
-
-NLLB Semantic Similarity
-
-Structural & Heuristic Checks
-↓
+- BLEU
+- CHrF
+- mBERT Semantic Similarity
+- NLLB Semantic Similarity
+- Structural & Heuristic Checks
+        ↓
 Bayesian Threshold Optimization
-↓
+        ↓
 Machine Learning Classification
 (Logistic Regression, Decision Tree, Naïve Bayes)
-↓
+        ↓
 Error Taxonomy Assignment
-↓
+        ↓
 Analytics-Ready Quality & Error Insights
+
 
 ## Technology Stack
 
