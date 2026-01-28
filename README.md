@@ -58,10 +58,13 @@ Analytics-Ready Quality & Error Insights
 
 ## Technology Stack
 
-- **Programming Language:** Apache Hadoop MapReduce
-- **NLP Metrics:** Python (Streaming API for Mapper & Reducer)
-- **Machine Learning:** Python (Pandas, Matplotlib, Seaborn)
-- **Environment:** Single-node Hadoop cluster (Local / Cloud VM)
+- **Programming Language:** Python
+- **NLP Evaluation Metrics:** BLEU, CHrF
+- **Embedding Models:** mBERT, NLLB
+- **Machine Learning:** scikit-learn (Logistic Regression, Decision Tree, Naïve Bayes)
+- **Mathematical Optimization technique:** Bayesian Optimization
+- **Data Processing & Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib
 
 ## Analytical Outputs
 
@@ -112,9 +115,12 @@ Planned extensions include:
 
 ## Repository Structure
 
-- `data_preparation.py` – Loads and aligns FLORES sentence pairs, creates ground truth labels
-- `metrics.py` - Computes lexical, semantic, and structural metrics
-- `threshold_optimization.py` – Bayesian optimization of metric thresholds
-- `classification_models.py` – Trains and evaluates ML classifiers
-- `analysis.ipynb` – Exploratory analysis, visualizations, and results interpretation
+- `01_combine_dev_and_test_splits.ipynb` – Combines dev and devtest splits and creates the Ground Truth (GT) flag.
+- `02_lexical_metrics_computation_combined.ipynb` - Computes lexical similarity metrics for each sentence pair.
+- `03_mBERT_semantic_similarity_combined.ipynb` - Computes mBERT cosine similarity for each sentence pair.
+- `04_nllb_semantic_similarity_combined.ipynb` – Computes NLLB cosine similarity for each sentence pair.
+- `05_heuristics_combined.ipynb` – Computes heuristic metrics for each sentence pair.
+- `06_Tagging_deterministic_thresholds.ipynb` – Uses Bayesian Optimization to determine optimal thresholds and tags mistranslation error types.
+- `07_Machine_learning.ipynb` – Trains, evaluates, and saves machine learning classification models.
+- `08_Data_exploration.ipynb` – Generates exploratory data analysis visualizations.
 
